@@ -1,0 +1,24 @@
+
+### 📜 requirements.txt
+
+
+scikit-learn
+nltk
+
+
+⚡ Optional: If you want to ensure smooth execution, you can also include these (since your code uses regex, random, and time which are built-in, but some users prefer a more complete list):
+
+```
+scikit-learn
+nltk
+regex
+```
+
+---
+
+✅ After creating this file in your project folder, anyone can set up the environment with:
+
+```bash
+pip install -r requirements.txt
+```
+
